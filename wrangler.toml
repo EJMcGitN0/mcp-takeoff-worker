@@ -1,0 +1,14 @@
+name = "mcp-takeoff-worker"
+main = "src/index.ts"
+compatibility_date = "2026-12-01"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+CLAUDE_MODEL = "claude-opus-5-5"
+MAX_PDF_BYTES = "20000000"
+# Comma-separated hostnames the server may fetch PDFs from. Empty = any public https host.
+PDF_HOST_ALLOWLIST = ""
+
+# Secrets (set with `wrangler secret put`, never commit):
+#   ANTHROPIC_API_KEY  - Claude API key
+#   MCP_AUTH_TOKEN     - bearer token clients must send

@@ -1,0 +1,12 @@
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "method": "tools/call",
+  "params": {
+    "name": "extract_line_items",
+    "arguments": {
+      "pdf_url": "https://example.com/plans/A-601-door-schedule.pdf",
+      "trade": "Division 08 openings"
+    }
+  }
+}
